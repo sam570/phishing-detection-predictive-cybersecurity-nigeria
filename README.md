@@ -19,4 +19,4 @@ HOW TO RUN
 3. Launch Jupyter: jupyter notebook
 4. Open Model(A&B).ipynb and run all cells in order. Model training and validation may take considerable time.
 
-The notebook is provided unchanged; exact original library versions were not supplied.
+
